@@ -1,0 +1,7 @@
+- [Home](https://github.com/Manolomon/uvehavior-desktop/wiki)
+- **Usage**
+  - Experiment Management
+  - Behavioral Observation
+  - Analysis and Graphs
+- [Maintainance](https://github.com/Manolomon/uvehavior-desktop/wiki/Maintenance)
+- [Testing](https://github.com/Manolomon/uvehavior-desktop/wiki/Test)
