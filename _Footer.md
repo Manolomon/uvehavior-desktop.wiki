@@ -1,1 +1,1 @@
-Universidad Veracruzana (2020) • Project Maintained by [Manolomon](https://github.com/Manolomon)
+Universidad Veracruzana (2020) • Project maintained by [Manolomon](https://github.com/Manolomon)
