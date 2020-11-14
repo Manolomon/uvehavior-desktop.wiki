@@ -1,4 +1,5 @@
 - [Home](https://github.com/Manolomon/uvehavior-desktop/wiki)
+- *Installation*
 - **Usage**
   - Experiment Management
   - Behavioral Observation
