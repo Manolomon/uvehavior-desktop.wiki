@@ -2,7 +2,7 @@
 - [Installation](https://github.com/Manolomon/uvehavior-desktop/wiki/Installation)
 - **Usage**
   - [Experiment Management](https://github.com/Manolomon/uvehavior-desktop/wiki/Experiment-Management)
-  - [Behavioral Observation](https://github.com/Manolomon/uvehavior-desktop/wiki/Video-Evaluation)
-  - [Analysis and Graphs](https://github.com/Manolomon/uvehavior-desktop/wiki/Data-Analysis)
+  - [Behavioral Observation](https://github.com/Manolomon/uvehavior-desktop/wiki/Behavioral-Observation)
+  - [Analysis and Graphs](https://github.com/Manolomon/uvehavior-desktop/wiki/Analysis-and-Graphs)
 - [Maintainance](https://github.com/Manolomon/uvehavior-desktop/wiki/Maintenance)
 - [Testing](https://github.com/Manolomon/uvehavior-desktop/wiki/Testing)
