@@ -10,5 +10,6 @@ UVehavior is a cross-platform and open-source tool for behavior analysis. The ac
   - [Experiment Management](https://github.com/Manolomon/uvehavior-desktop/wiki/Experiment-Management)
   - [Behavioral Observation](https://github.com/Manolomon/uvehavior-desktop/wiki/Behavioral-Observation)
   - [Analysis and Graphs](https://github.com/Manolomon/uvehavior-desktop/wiki/Analysis-and-Graphs)
+  - [Dataset Example](https://github.com/Manolomon/uvehavior-desktop/wiki/Dataset-Example)
 - [Maintainance](https://github.com/Manolomon/uvehavior-desktop/wiki/Maintenance)
 - [Testing](https://github.com/Manolomon/uvehavior-desktop/wiki/Testing)
