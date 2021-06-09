@@ -5,4 +5,4 @@
   - Behavioral Observation
   - Analysis and Graphs
 - [Maintainance](https://github.com/Manolomon/uvehavior-desktop/wiki/Maintenance)
-- [Testing](https://github.com/Manolomon/uvehavior-desktop/wiki/Test)
+- [Testing](https://github.com/Manolomon/uvehavior-desktop/wiki/Testing)
