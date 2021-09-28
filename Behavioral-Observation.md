@@ -9,7 +9,7 @@ A click on `EVALUATE` will start the behavior evaluation, and a pop-up window wi
 
 ## Video Evaluation
 
-At the upper right corner of this screen is the Analysis section, where Uvehavior will confirm the options selected for the current evaluation, such as the test, its duration, the group, the subject, and the name of the video selected. Likewise, in the section down below will be displayed the Behavior Log, where the behaviors selected to analyze and their corresponding keys will be shown along with the variables of study per behavior: the latency, frequency, and duration during the test.
+At the upper right corner of this screen is the Analysis section, where UVehavior will confirm the options selected for the current evaluation, such as the test, its duration, the group, the subject, and the name of the video selected. Likewise, in the section down below will be displayed the Behavior Log, where the behaviors selected to analyze and their corresponding keys will be shown along with the variables of study per behavior: the latency, frequency, and duration during the test.
 On the other hand, the left part of the screen will show the vide player window with the selected video loaded, and the following media controls:
 
 - `PLAY / PAUSE`: Toggle play/pause video before and during the analysis (alternatively pressing the space bar, without altering the record times that have been taken so far).
@@ -21,4 +21,3 @@ Once the duration of the test (analysis) is over, the video will stop and the us
 
 >Video Evaluation Screen with an evaluation running (Dark Theme)
 >![Annotation](https://user-images.githubusercontent.com/31350932/121354095-2ef02e80-c8f4-11eb-8255-5d3eca873d6d.png)
-
