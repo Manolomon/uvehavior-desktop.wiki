@@ -1,4 +1,4 @@
-Uvehavior integrates a set of features that allow the user to export and plot the experimental results collected during the video evaluations.
+UVehavior integrates a set of features that allow the user to export and plot the experimental results collected during the video evaluations.
 Once the records of the desired experimental subjects have been saved and finished, the data can be exported from the experiment or project main screen (where the tests and experimental groups are registered), right next to the name of the experiment there are 4 icons with the following functions:
 
 - `Charts and Evaluation`: Section that shows all the records of that experiment with the date of the day it was generated, as well as allows plotting the behavior transitions graphs of those evaluations.
