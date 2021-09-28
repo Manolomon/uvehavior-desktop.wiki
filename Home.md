@@ -1,6 +1,6 @@
-## Uvehavior
+## UVehavior
 
-UVehavior is a cross-platform and open-source tool for behavior analysis. The activities available in Uvehavior comprise the processes of planning, conducting, and analyzing behavior tests. The main utility of this tool includes the video evaluation of experimental subjects, not dependent on the species in question. It is based on the electron package and is implemented in the Typescript Language. The Uvehavior tool is available for download on [`GitHubh`(https://github.com/Manolomon/uvehavior-desktop).
+UVehavior is a cross-platform and open-source tool for behavior analysis. The activities available in Uvehavior comprise the processes of planning, conducting, and analyzing behavior tests. The main utility of this tool includes the video evaluation of experimental subjects, not dependent on the species in question. It is based on the electron package and is implemented in the Typescript Language. The UVehavior tool is available for download on [`GitHubh`(https://github.com/Manolomon/uvehavior-desktop).
 
 ## Wiki Pages
 
